@@ -1,0 +1,67 @@
+// 청첩장에 표시되는 모든 개인 정보. 샘플 값은 이곳에서 교체한다.
+export const config = {
+  groom: { name: "김민혁", father: "", mother: "이경아", phone: "010-5560-6353" },
+  bride: { name: "성현선", father: "성락준", mother: "조미숙", phone: "010-5019-0356" },
+  cover: "images/cover.jpg",
+  weddingDate: "2027-01-03T12:40:00+09:00",
+  venue: {
+    name: "루이비스컨벤션 송파문정",
+    hall: "B1층",
+    address: "서울특별시 송파구 법원로9길 26 H비즈니스파크 D동",
+    transport: [
+      { title: "셔틀버스", lines: ["8호선 문정역 4번 출구 앞에서 10분 배차로 운행합니다."], warn: "수서역은 셔틀버스가 없습니다." },
+      { title: "버스", sub: "문정로데오거리 하차", rows: [
+        ["일반(초록)", "30, 31, 32, 331, 100, 119"],
+        ["간선(파랑)", "302, 303, 320, 333, 343, 345, 350, 360"],
+        ["지선(초록)", "3420"],
+        ["광역(빨강)", "9403"],
+        ["직행좌석(빨강)", "500-1, 1009, 1112, 1117, 1650, 3302, G2100"],
+      ] },
+      { title: "자가용", lines: [
+        "네비게이션에 \"루이비스컨벤션 문정\"을 입력해주세요.",
+        "웨딩홀 건물(H비즈니스파크) 내 B1~B4층에 1,300여 대 주차할 수 있습니다.",
+      ] },
+    ],
+  },
+  greeting: [
+    "서로의 삶에 따뜻한 동반자가 되어",
+    "사랑과 신뢰로 한 가정을 이루려 합니다.",
+    "축복의 자리에 귀한 걸음 하시어",
+    "저희의 새로운 시작을 함께해 주세요.",
+  ],
+  gallery: [
+    "images/gallery-11.jpg",
+    "images/gallery-10.jpg",
+    "images/gallery-09.jpg",
+    "images/gallery-01.jpg",
+    "images/gallery-02.jpg",
+    "images/gallery-03.jpg",
+    "images/gallery-05.jpg",
+    "images/gallery-06.jpg",
+    "images/gallery-07.jpg",
+    "images/gallery-08.jpg",
+    "images/gallery-12.jpg",
+    "images/gallery-13.jpg",
+    "images/gallery-14.jpg",
+    "images/gallery-15.jpg",
+    "images/gallery-16.jpg",
+    "images/gallery-17.jpg",
+    "images/gallery-18.jpg",
+    "images/gallery-19.jpg",
+    "images/gallery-20.jpg",
+    "images/gallery-21.jpg",
+    "images/gallery-22.jpg",
+  ],
+  accounts: {
+    groom: [
+      { bank: "우리은행", number: "1002-452-957269", role: "신랑", name: "김민혁" },
+      { bank: "우리은행", number: "1002-452-965464", role: "어머니", name: "이경아" },
+    ],
+    bride: [
+      { bank: "카카오뱅크", number: "3333-29-5300712", role: "신부", name: "성현선" },
+      { bank: "우리은행", number: "1002-139-926585", role: "아버지", name: "성락준" },
+      { bank: "카카오뱅크", number: "3333-209-408910", role: "어머니", name: "조미숙" },
+    ],
+  },
+  rsvpUrl: "https://script.google.com/macros/s/AKfycbxrs8PvDjwxBDEUM4sGUlGBi9Txuw91V95BUwwt0jDvso5ZNfXScIKJfODws7E5zqkdIQ/exec",
+};
