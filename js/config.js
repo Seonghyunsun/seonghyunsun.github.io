@@ -6,7 +6,7 @@ export const config = {
   weddingDate: "2027-01-03T12:40:00+09:00",
   venue: {
     name: "루이비스컨벤션 송파문정",
-    hall: "B1층",
+    hall: "B1층 그레이스홀",
     address: "서울특별시 송파구 법원로9길 26 H비즈니스파크 D동",
     transport: [
       { title: "셔틀버스", lines: ["8호선 문정역 4번 출구 앞에서 10분 배차로 운행합니다."], warn: "수서역은 셔틀버스가 없습니다." },
